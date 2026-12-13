@@ -38,4 +38,4 @@ Lists the graphics devices found by asking the Vulkan driver (the same method Vu
 - Optional: Mod Menu and Cloth Config (for the config screen)
 
 ## License
-MIT 
+MPL
